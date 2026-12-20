@@ -90,7 +90,7 @@ lxqt-policykit-agent &
 
 ${SUDO_CMD} chronyd -q &
 
-${SUDO_CMD} light -S 15
+#${SUDO_CMD} light -S 15
 
 fastcompmgr &
 

@@ -47,11 +47,11 @@ super + alt + b
 super + shift + alt + b
 	TMP_BRIGHTNESS_FILE=~/".brightness.$(bspc query -M -m focused --names).tmp" ; dc -e "$(cat $TMP_BRIGHTNESS_FILE) 5.00 - p" > $TMP_BRIGHTNESS_FILE ; xrandr --output $(bspc query -M -m focused --names) --brightness $(cat $TMP_BRIGHTNESS_FILE) ; notify-send "Fake Brightness set to: $(cat $TMP_BRIGHTNESS_FILE)"
 
-XF86MonBrightness{Up,Down}
-	$(command -v doas || command -v sudo) light -{A,U} 5 ; notify-send "Current Brightness: $(light -G)"
+#XF86MonBrightness{Up,Down}
+#	$(command -v doas || command -v sudo) light -{A,U} 5 ; notify-send "Current Brightness: $(light -G)"
 
-XF86Audio{Next,Prev}
-	$(command -v doas || command -v sudo) light -{A,U} 5 ; notify-send "Current Brightness: $(light -G)"
+#XF86Audio{Next,Prev}
+#	$(command -v doas || command -v sudo) light -{A,U} 5 ; notify-send "Current Brightness: $(light -G)"
 
 XF86Audio{Raise,Lower}Volume
 	wpctl set-volume @DEFAULT_SINK@ .05{+,-} ; notify-send "$(wpctl get-volume @DEFAULT_SINK@)"
