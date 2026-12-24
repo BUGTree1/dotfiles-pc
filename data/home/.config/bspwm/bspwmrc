@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+# DO NOT INSTALL xf86-video-amdgpu DDX DRIVER!
+
 #exec > /var/log/bspwmrc.log
 
 SUDO_CMD=$(command -v doas || command -v sudo)

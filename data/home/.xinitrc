@@ -1,3 +1,3 @@
-/etc/lightdm/display-setup.sh
+/etc/lightdm/setup-displays.sh
 
 exec bspwm
