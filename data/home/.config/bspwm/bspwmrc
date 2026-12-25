@@ -31,6 +31,8 @@ export QT_QPA_PLATFORMTHEME="qt5ct"
 
 export ADW_DISABLE_PORTAL=1
 
+export QT_MEDIA_BACKEND=gstreamer
+
 xmodmap -e "keycode 248 = XF86Launch1"
 
 #pgrep -x sxhkd > /dev/null || sxhkd &
