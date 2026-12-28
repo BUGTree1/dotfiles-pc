@@ -36,7 +36,7 @@ Print
         scrot -p -Z 9 -q 100 --format png -M $(xrandr --listactivemonitors | grep -w "$(bspc query -M -m focused --names)" | grep -o "^ [0-9]*") - | xclip -selection clipboard -target image/png
 
 super + b
-	TMP_BRIGHTNESS_FILE=~/".brightness.$(bspc query -M -m focused --names).tmp" ; dc -e "$(cat $TMP_BRIGHTNESS_FILE) 0.05 + p" > $TMP_BRIGHTNESS_FILCE ; xrandr --output $(bspc query -M -m focused --names) --brightness $(cat $TMP_BRIGHTNESS_FILE) ; notify-send "Fake Brightness set to: $(cat $TMP_BRIGHTNESS_FILE)"
+	TMP_BRIGHTNESS_FILE=~/".brightness.$(bspc query -M -m focused --names).tmp" ; dc -e "$(cat $TMP_BRIGHTNESS_FILE) 0.05 + p" > $TMP_BRIGHTNESS_FILE ; xrandr --output $(bspc query -M -m focused --names) --brightness $(cat $TMP_BRIGHTNESS_FILE) ; notify-send "Fake Brightness set to: $(cat $TMP_BRIGHTNESS_FILE)"
 
 super + shift + b
 	TMP_BRIGHTNESS_FILE=~/".brightness.$(bspc query -M -m focused --names).tmp" ; dc -e "$(cat $TMP_BRIGHTNESS_FILE) 0.05 - p" > $TMP_BRIGHTNESS_FILE ; xrandr --output $(bspc query -M -m focused --names) --brightness $(cat $TMP_BRIGHTNESS_FILE) ; notify-send "Fake Brightness set to: $(cat $TMP_BRIGHTNESS_FILE)"
